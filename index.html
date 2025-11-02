@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script defer src="./script.js"></script>
+    
+    <title>Document</title>
+</head>
+<body id="body" class="w-full h-screen flex justify-center items-center ">
+    
+    
+<form action="" class="flex flex-col gap-5">
+    <input  placeholder="name" class="border p-3 border-zinc-300" type="text" id="firstnameInput">
+    <input  placeholder="lastname" class="border  p-3 border-zinc-300" type="text" id="lastnameInput">
+    <input placeholder="email" class="border p-3 border-zinc-300" type="email" name="" id="emailInput">
+    <div class="border border-zinc-300 relative">
+        <input placeholder="password" class=" w-full h-full  p-3 " type="password" name="" id="passwordInput">
+        <button id="passwordToggle" class="absolute top-3  cursor-pointer  right-2">
+            <img  id="passwordVisible"  class="hidden " src="/assests/icons/eye.svg" alt="" srcset="">
+        <img id="passwordInvisible" src="/assests/icons/eye-off.svg" alt="" srcset="">
+        </button>
+        
+    </div>
+    
+    <button class="bg-green-400 py-2" id="submitBtn">Send</button>
+</form>
+</body>
+</html>
